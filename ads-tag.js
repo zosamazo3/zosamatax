@@ -2,7 +2,7 @@
    下の "" の中に、Google広告で発行された「send_to」の値を貼り付けてください。
    例： var SEND_TO = "AW-1234567890/AbCdEfGhIjKlMnOp";
    空欄のあいだは何も送信しません。書き換えるのはこの1か所だけです。 */
-var SEND_TO = "";
+var SEND_TO = "AW-18654633212/3hWhCL_v9tMdEPy5nL9F";
 
 (function(){
   if (!/^AW-\d+\/[\w-]+$/.test(SEND_TO)) return;
