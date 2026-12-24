@@ -9,15 +9,8 @@
 <meta property="og:description" content="記帳代行から決算・申告まで。決算・申告込みで年間18万円（税別）〜。完全オンラインで全国対応。">
 <meta property="og:type" content="website">
 
-<!-- ▼ Google広告 / GA4 のタグはここに貼り付けてください
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-XXXXXXXXXX');
-</script>
-▲ -->
+<!-- Google広告の計測タグ（設定は ads-tag.js の1か所だけ） -->
+<script src="ads-tag.js"></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -679,17 +672,6 @@ footer a{text-decoration:underline}
   $("kichoOn").addEventListener("change",update);
   $("kichoRows").addEventListener("input",update);
   update();
-
-
-  // CTAクリックを広告のコンバージョンとして計測（gtag設定時のみ）
-  document.querySelectorAll(".js-cta").forEach(function(a){
-    a.addEventListener("click",function(){
-      if (typeof gtag === "function"){
-        gtag("event","generate_lead",{cta_position:a.dataset.cta});
-        // gtag("event","conversion",{send_to:"AW-XXXXXXXXXX/XXXXXXXXXXXX"});
-      }
-    });
-  });
 })();
 </script>
 </body>

@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>税務・会計コラム｜蓮田市の税理士 長谷川涼太税理士事務所</title>
 <meta name="description" content="確定申告、クラウド会計、記帳代行など、個人事業主と中小企業に役立つ税務・会計の情報を、埼玉県蓮田市の税理士・公認会計士がわかりやすく解説します。">
-<!-- ▼ Google広告 / GA4 のタグを使う場合は、index.html と同じものをここに貼り付けてください ▲ -->
+<!-- Google広告の計測タグ（設定は ads-tag.js の1か所だけ） -->
+<script src="ads-tag.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
@@ -390,10 +391,6 @@ footer a{text-decoration:underline}
 </div>
 
 <script>
-// CTAクリックを計測（gtag設定時のみ）
-document.querySelectorAll(".js-cta").forEach(function(a){
-  a.addEventListener("click",function(){ if (typeof gtag === "function") gtag("event","generate_lead",{cta_position:"column_"+a.dataset.cta}); });
-});
 </script>
 </body>
 </html>
